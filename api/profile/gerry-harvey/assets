@@ -4,19 +4,9 @@
     "ticker": "BGP-NZ",
     "companyName": "Briscoe Group",
     "numberOfShares": 5250000.0,
-    "sharePrice": 2.2589621869373055,
+    "sharePrice": 2.179375136552327,
     "currencyCode": "NZD",
-    "exchangeRate": 1.8327,
-    "interactive": false
-  },
-  {
-    "exchange": "ASX",
-    "ticker": "HVN-AU",
-    "companyName": "Harvey Norman Holdings Ltd.",
-    "numberOfShares": 469208000.0,
-    "sharePrice": 2.71782047907344,
-    "currencyCode": "AUD",
-    "exchangeRate": 1.5196,
+    "exchangeRate": 1.8308,
     "interactive": false
   },
   {
@@ -24,9 +14,19 @@
     "ticker": "HVN-AU",
     "companyName": "Harvey Norman Holdings Ltd.",
     "numberOfShares": -11140000.0,
-    "sharePrice": 2.71782047907344,
+    "sharePrice": 2.749734325185972,
     "currencyCode": "AUD",
-    "exchangeRate": 1.5196,
+    "exchangeRate": 1.5056,
+    "interactive": false
+  },
+  {
+    "exchange": "ASX",
+    "ticker": "HVN-AU",
+    "companyName": "Harvey Norman Holdings Ltd.",
+    "numberOfShares": 469208000.0,
+    "sharePrice": 2.749734325185972,
+    "currencyCode": "AUD",
+    "exchangeRate": 1.5056,
     "interactive": false
   }
 ]
