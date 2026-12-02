@@ -4,9 +4,9 @@
     "ticker": "600297-CN",
     "companyName": "China Grand Automotive",
     "numberOfShares": 0.0,
-    "sharePrice": 0.11724562959399942,
+    "sharePrice": 0.11721567684539554,
     "currencyCode": "CNY",
-    "exchangeRate": 6.6527,
+    "exchangeRate": 6.6544,
     "interactive": false
   },
   {
@@ -14,9 +14,9 @@
     "ticker": "600256-CN",
     "companyName": "GUANGHUI ENERGY CO",
     "numberOfShares": 652297000.0,
-    "sharePrice": 0.9740406150886106,
+    "sharePrice": 0.9888194277470546,
     "currencyCode": "CNY",
-    "exchangeRate": 6.6527,
+    "exchangeRate": 6.6544,
     "interactive": false
   },
   {
@@ -24,29 +24,9 @@
     "ticker": "600256-CN",
     "companyName": "GUANGHUI ENERGY CO",
     "numberOfShares": -228120000.0,
-    "sharePrice": 0.9740406150886106,
+    "sharePrice": 0.9888194277470546,
     "currencyCode": "CNY",
-    "exchangeRate": 6.6527,
-    "interactive": false
-  },
-  {
-    "exchange": "SHANGHAI",
-    "ticker": "600603-CN",
-    "companyName": "Guanghui Logistics",
-    "numberOfShares": -12515000.0,
-    "sharePrice": 0.6523667082537916,
-    "currencyCode": "CNY",
-    "exchangeRate": 6.6527,
-    "interactive": false
-  },
-  {
-    "exchange": "SHANGHAI",
-    "ticker": "600603-CN",
-    "companyName": "Guanghui Logistics",
-    "numberOfShares": 301000000.0,
-    "sharePrice": 0.6523667082537916,
-    "currencyCode": "CNY",
-    "exchangeRate": 6.6527,
+    "exchangeRate": 6.6544,
     "interactive": false
   },
   {
@@ -54,10 +34,30 @@
     "ticker": "600603-CN",
     "companyName": "Guanghui Logistics",
     "numberOfShares": -84750000.0,
-    "exerciseOptionPrice": -1.268657838170968,
-    "sharePrice": 0.6523667082537916,
+    "exerciseOptionPrice": -1.26833373407069,
+    "sharePrice": 0.6476917528251983,
     "currencyCode": "CNY",
-    "exchangeRate": 6.6527,
+    "exchangeRate": 6.6544,
+    "interactive": false
+  },
+  {
+    "exchange": "SHANGHAI",
+    "ticker": "600603-CN",
+    "companyName": "Guanghui Logistics",
+    "numberOfShares": -12515000.0,
+    "sharePrice": 0.6476917528251983,
+    "currencyCode": "CNY",
+    "exchangeRate": 6.6544,
+    "interactive": false
+  },
+  {
+    "exchange": "SHANGHAI",
+    "ticker": "600603-CN",
+    "companyName": "Guanghui Logistics",
+    "numberOfShares": 301000000.0,
+    "sharePrice": 0.6476917528251983,
+    "currencyCode": "CNY",
+    "exchangeRate": 6.6544,
     "interactive": false
   }
 ]
