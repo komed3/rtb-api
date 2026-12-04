@@ -1,12 +1,22 @@
 [
   {
     "exchange": "KOREA",
+    "ticker": "131030-KR",
+    "companyName": "OPTUS Pharmaceutical",
+    "numberOfShares": 200000.0,
+    "sharePrice": 4.388809290400423,
+    "currencyCode": "KRW",
+    "exchangeRate": 1326.1,
+    "interactive": false
+  },
+  {
+    "exchange": "KOREA",
     "ticker": "000250-KR",
     "companyName": "Sam Chun Dang Pharm",
-    "numberOfShares": 7970000.0,
-    "sharePrice": 142.31277117524996,
+    "numberOfShares": 7924000.0,
+    "sharePrice": 145.9920066360003,
     "currencyCode": "KRW",
-    "exchangeRate": 1325.25,
+    "exchangeRate": 1326.1,
     "interactive": false
   }
 ]
