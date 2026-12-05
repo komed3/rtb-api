@@ -4,7 +4,7 @@
     "ticker": "ABBV-US",
     "companyName": "AbbVie Inc.",
     "numberOfShares": 232000.0,
-    "sharePrice": 286.2,
+    "sharePrice": 285.6,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -14,7 +14,17 @@
     "ticker": "NVDA-US",
     "companyName": "Nvidia",
     "numberOfShares": 0.0,
-    "sharePrice": 151.72,
+    "sharePrice": 150.57,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "PLSE-US",
+    "companyName": "Pulse BioSciences",
+    "numberOfShares": 873000.0,
+    "sharePrice": 47.56,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -25,50 +35,7 @@
     "companyName": "Pulse BioSciences",
     "numberOfShares": 349000.0,
     "exerciseOptionPrice": 2.05,
-    "sharePrice": 48.19,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "PLSE-US",
-    "companyName": "Pulse BioSciences",
-    "numberOfShares": 873000.0,
-    "sharePrice": 48.19,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "SMMT-US",
-    "companyName": "Summit Therapeutics",
-    "numberOfShares": 2400000.0,
-    "exerciseOptionPrice": 4.4,
-    "sharePrice": 27.69,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "SMMT-US",
-    "companyName": "Summit Therapeutics",
-    "numberOfShares": 15000.0,
-    "exerciseOptionPrice": 4.75,
-    "sharePrice": 27.69,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "SMMT-US",
-    "companyName": "Summit Therapeutics",
-    "numberOfShares": 5994000.0,
-    "exerciseOptionPrice": 1.68,
-    "sharePrice": 27.69,
+    "sharePrice": 47.56,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -78,7 +45,7 @@
     "ticker": "SMMT-US",
     "companyName": "Summit Therapeutics",
     "numberOfShares": 36932000.0,
-    "sharePrice": 27.69,
+    "sharePrice": 28.32,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -89,7 +56,7 @@
     "companyName": "Summit Therapeutics",
     "numberOfShares": 153000.0,
     "exerciseOptionPrice": 1.06,
-    "sharePrice": 27.69,
+    "sharePrice": 28.32,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -100,7 +67,7 @@
     "companyName": "Summit Therapeutics",
     "numberOfShares": 3323.0,
     "exerciseOptionPrice": 3.71,
-    "sharePrice": 27.69,
+    "sharePrice": 28.32,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -111,7 +78,7 @@
     "companyName": "Summit Therapeutics",
     "numberOfShares": 233000.0,
     "exerciseOptionPrice": 1.29,
-    "sharePrice": 27.69,
+    "sharePrice": 28.32,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -122,7 +89,7 @@
     "companyName": "Summit Therapeutics",
     "numberOfShares": 200000.0,
     "exerciseOptionPrice": 3.71,
-    "sharePrice": 27.69,
+    "sharePrice": 28.32,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -133,7 +100,40 @@
     "companyName": "Summit Therapeutics",
     "numberOfShares": 8792000.0,
     "exerciseOptionPrice": 1.68,
-    "sharePrice": 27.69,
+    "sharePrice": 28.32,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "SMMT-US",
+    "companyName": "Summit Therapeutics",
+    "numberOfShares": 2400000.0,
+    "exerciseOptionPrice": 4.4,
+    "sharePrice": 28.32,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "SMMT-US",
+    "companyName": "Summit Therapeutics",
+    "numberOfShares": 15000.0,
+    "exerciseOptionPrice": 4.75,
+    "sharePrice": 28.32,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "SMMT-US",
+    "companyName": "Summit Therapeutics",
+    "numberOfShares": 5994000.0,
+    "exerciseOptionPrice": 1.68,
+    "sharePrice": 28.32,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false

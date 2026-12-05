@@ -4,9 +4,9 @@
     "ticker": "CAA-ZA",
     "companyName": "CA Sales Holdings",
     "numberOfShares": 45174000.0,
-    "sharePrice": 0.733493521573677,
+    "sharePrice": 0.720643123743899,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
     "interactive": false
   },
   {
@@ -14,9 +14,9 @@
     "ticker": "CPI-ZA",
     "companyName": "Capitec Bank Holdings Ltd",
     "numberOfShares": 6752000.0,
-    "sharePrice": 261.9267426219519,
+    "sharePrice": 257.49009474590866,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
     "interactive": false
   },
   {
@@ -24,9 +24,9 @@
     "ticker": "COH-ZA",
     "companyName": "Curro Holdings",
     "numberOfShares": 98608000.0,
-    "sharePrice": 0.8398385854381991,
+    "sharePrice": 0.838931955211025,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
     "interactive": false
   },
   {
@@ -34,9 +34,9 @@
     "ticker": "KAL-ZA",
     "companyName": "KAL Group",
     "numberOfShares": 5321000.0,
-    "sharePrice": 2.5660776491417665,
+    "sharePrice": 2.555268446741315,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
     "interactive": false
   },
   {
@@ -44,20 +44,9 @@
     "ticker": "KST-ZA",
     "companyName": "PSG Financial Services",
     "numberOfShares": 196706000.0,
-    "sharePrice": 1.7998183511341557,
+    "sharePrice": 1.8214183175423486,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
-    "interactive": false
-  },
-  {
-    "exchange": "JSE",
-    "ticker": "PSG-ZA",
-    "companyName": "PSG Group Limited",
-    "numberOfShares": 94000.0,
-    "exerciseOptionPrice": 0.07866085696876329,
-    "sharePrice": 1.319253630103126,
-    "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
     "interactive": false
   },
   {
@@ -65,9 +54,20 @@
     "ticker": "PSG-ZA",
     "companyName": "PSG Group Limited",
     "numberOfShares": 41162000.0,
-    "sharePrice": 1.319253630103126,
+    "sharePrice": 1.3178294573643412,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
+    "interactive": false
+  },
+  {
+    "exchange": "JSE",
+    "ticker": "PSG-ZA",
+    "companyName": "PSG Group Limited",
+    "numberOfShares": 94000.0,
+    "exerciseOptionPrice": 0.07857594028136665,
+    "sharePrice": 1.3178294573643412,
+    "currencyCode": "ZAR",
+    "exchangeRate": 17.415,
     "interactive": false
   },
   {
@@ -75,9 +75,9 @@
     "ticker": "SDO-ZA",
     "companyName": "Stadio Holdings",
     "numberOfShares": 43346000.0,
-    "sharePrice": 0.9036456237569125,
+    "sharePrice": 0.8883146712604078,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
     "interactive": false
   },
   {
@@ -85,9 +85,9 @@
     "ticker": "SNH-DE",
     "companyName": "Steinhoff Intl Holdings",
     "numberOfShares": 7000000.0,
-    "sharePrice": 0.0010855405992184109,
+    "sharePrice": 0.001082485386447283,
     "currencyCode": "EUR",
-    "exchangeRate": 0.9212,
+    "exchangeRate": 0.9238,
     "interactive": false
   },
   {
@@ -95,9 +95,9 @@
     "ticker": "ZED-ZA",
     "companyName": "Zeder Investments Ltd",
     "numberOfShares": 80000.0,
-    "sharePrice": 0.060358009220404456,
+    "sharePrice": 0.060292850990525414,
     "currencyCode": "ZAR",
-    "exchangeRate": 17.3962,
+    "exchangeRate": 17.415,
     "interactive": false
   }
 ]
