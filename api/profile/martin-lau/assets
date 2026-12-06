@@ -4,7 +4,7 @@
     "ticker": "JD-US",
     "companyName": "JD.com Inc.",
     "numberOfShares": 0.0,
-    "sharePrice": 25.3,
+    "sharePrice": 25.14,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -14,63 +14,9 @@
     "ticker": "3690-HK",
     "companyName": "Meituan Dianping",
     "numberOfShares": 0.0,
-    "sharePrice": 8.292053927075887,
+    "sharePrice": 8.16250989201746,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
-    "interactive": false
-  },
-  {
-    "exchange": "HONG KONG",
-    "ticker": "700-HK",
-    "companyName": "Tencent",
-    "numberOfShares": 36057000.0,
-    "sharePrice": 43.63701358390359,
-    "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
-    "interactive": false
-  },
-  {
-    "exchange": "HONG KONG",
-    "ticker": "700-HK",
-    "companyName": "Tencent",
-    "numberOfShares": 4400000.0,
-    "exerciseOptionPrice": 38.93882136656113,
-    "sharePrice": 43.63701358390359,
-    "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
-    "interactive": false
-  },
-  {
-    "exchange": "HONG KONG",
-    "ticker": "700-HK",
-    "companyName": "Tencent",
-    "numberOfShares": 0.0,
-    "exerciseOptionPrice": 67.91951792462466,
-    "sharePrice": 43.63701358390359,
-    "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
-    "interactive": false
-  },
-  {
-    "exchange": "HONG KONG",
-    "ticker": "700-HK",
-    "companyName": "Tencent",
-    "numberOfShares": 0.0,
-    "exerciseOptionPrice": 18.473598202430804,
-    "sharePrice": 43.63701358390359,
-    "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
-    "interactive": false
-  },
-  {
-    "exchange": "HONG KONG",
-    "ticker": "700-HK",
-    "companyName": "Tencent",
-    "numberOfShares": 5250000.0,
-    "exerciseOptionPrice": 23.701613726892045,
-    "sharePrice": 43.63701358390359,
-    "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
+    "exchangeRate": 7.8346,
     "interactive": false
   },
   {
@@ -78,10 +24,10 @@
     "ticker": "700-HK",
     "companyName": "Tencent",
     "numberOfShares": 3215000.0,
-    "exerciseOptionPrice": 45.70523950566847,
-    "sharePrice": 43.63701358390359,
+    "exerciseOptionPrice": 45.694738723100095,
+    "sharePrice": 42.682459857554946,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
+    "exchangeRate": 7.8346,
     "interactive": false
   },
   {
@@ -89,10 +35,64 @@
     "ticker": "700-HK",
     "companyName": "Tencent",
     "numberOfShares": 3507000.0,
-    "exerciseOptionPrice": 40.981513634970895,
-    "sharePrice": 43.63701358390359,
+    "exerciseOptionPrice": 40.972098128813215,
+    "sharePrice": 42.682459857554946,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8328,
+    "exchangeRate": 7.8346,
+    "interactive": false
+  },
+  {
+    "exchange": "HONG KONG",
+    "ticker": "700-HK",
+    "companyName": "Tencent",
+    "numberOfShares": 36057000.0,
+    "sharePrice": 42.682459857554946,
+    "currencyCode": "HKD",
+    "exchangeRate": 7.8346,
+    "interactive": false
+  },
+  {
+    "exchange": "HONG KONG",
+    "ticker": "700-HK",
+    "companyName": "Tencent",
+    "numberOfShares": 4400000.0,
+    "exerciseOptionPrice": 38.92987516912159,
+    "sharePrice": 42.682459857554946,
+    "currencyCode": "HKD",
+    "exchangeRate": 7.8346,
+    "interactive": false
+  },
+  {
+    "exchange": "HONG KONG",
+    "ticker": "700-HK",
+    "companyName": "Tencent",
+    "numberOfShares": 0.0,
+    "exerciseOptionPrice": 67.90391340974651,
+    "sharePrice": 42.682459857554946,
+    "currencyCode": "HKD",
+    "exchangeRate": 7.8346,
+    "interactive": false
+  },
+  {
+    "exchange": "HONG KONG",
+    "ticker": "700-HK",
+    "companyName": "Tencent",
+    "numberOfShares": 0.0,
+    "exerciseOptionPrice": 18.469353891711126,
+    "sharePrice": 42.682459857554946,
+    "currencyCode": "HKD",
+    "exchangeRate": 7.8346,
+    "interactive": false
+  },
+  {
+    "exchange": "HONG KONG",
+    "ticker": "700-HK",
+    "companyName": "Tencent",
+    "numberOfShares": 5250000.0,
+    "exerciseOptionPrice": 23.69616827917188,
+    "sharePrice": 42.682459857554946,
+    "currencyCode": "HKD",
+    "exchangeRate": 7.8346,
     "interactive": false
   }
 ]

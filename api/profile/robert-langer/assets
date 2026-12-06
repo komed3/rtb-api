@@ -4,7 +4,7 @@
     "ticker": "KRRO-US",
     "companyName": "Korro Bio",
     "numberOfShares": 0.0,
-    "sharePrice": 13.83,
+    "sharePrice": 13.59,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -24,7 +24,28 @@
     "ticker": "MRNA-US",
     "companyName": "Moderna, Inc.",
     "numberOfShares": 11509357.0,
-    "sharePrice": 245.96,
+    "sharePrice": 253.34,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "SEER-US",
+    "companyName": "Seer",
+    "numberOfShares": 18691.0,
+    "exerciseOptionPrice": 19.0,
+    "sharePrice": 1.84,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "SEER-US",
+    "companyName": "Seer",
+    "numberOfShares": 725847.0,
+    "sharePrice": 1.84,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -57,27 +78,6 @@
     "companyName": "Seer",
     "numberOfShares": 278580.0,
     "exerciseOptionPrice": 3.47,
-    "sharePrice": 1.84,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "SEER-US",
-    "companyName": "Seer",
-    "numberOfShares": 18691.0,
-    "exerciseOptionPrice": 19.0,
-    "sharePrice": 1.84,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "SEER-US",
-    "companyName": "Seer",
-    "numberOfShares": 725847.0,
     "sharePrice": 1.84,
     "currencyCode": "USD",
     "exchangeRate": 1.0,

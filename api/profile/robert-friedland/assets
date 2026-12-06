@@ -4,9 +4,9 @@
     "ticker": "SRL-AU",
     "companyName": "Clean Teq Holdings",
     "numberOfShares": 33654000.0,
-    "sharePrice": 10.515163554496095,
+    "sharePrice": 9.145456943162337,
     "currencyCode": "AUD",
-    "exchangeRate": 1.5102,
+    "exchangeRate": 1.5166,
     "interactive": false
   },
   {
@@ -14,9 +14,9 @@
     "ticker": "CNQ-AU",
     "companyName": "Clean Teq Water",
     "numberOfShares": 11384000.0,
-    "sharePrice": 0.27148722023573035,
+    "sharePrice": 0.2934194909666359,
     "currencyCode": "AUD",
-    "exchangeRate": 1.5102,
+    "exchangeRate": 1.5166,
     "interactive": false
   },
   {
@@ -24,19 +24,9 @@
     "ticker": "IE-CA",
     "companyName": "Ivanhoe Electric",
     "numberOfShares": 13507000.0,
-    "sharePrice": 6.246932622870364,
+    "sharePrice": 5.918783869378562,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4263,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "IVN-CA",
-    "companyName": "Ivanhoe Mines Ltd.",
-    "numberOfShares": 163392000.0,
-    "sharePrice": 4.571268316623431,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.4263,
+    "exchangeRate": 1.4209,
     "interactive": false
   },
   {
@@ -44,9 +34,19 @@
     "ticker": "IVN-CA",
     "companyName": "Ivanhoe Mines Ltd.",
     "numberOfShares": -47050000.0,
-    "sharePrice": 4.571268316623431,
+    "sharePrice": 4.447885143219087,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4263,
+    "exchangeRate": 1.4209,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "IVN-CA",
+    "companyName": "Ivanhoe Mines Ltd.",
+    "numberOfShares": 163392000.0,
+    "sharePrice": 4.447885143219087,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.4209,
     "interactive": false
   }
 ]
