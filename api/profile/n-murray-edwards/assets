@@ -73,28 +73,6 @@
     "exchange": "TORONTO",
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
-    "numberOfShares": 250000.0,
-    "exerciseOptionPrice": 27.314622314622312,
-    "sharePrice": 44.421344421344415,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.443,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "CNQ-CA",
-    "companyName": "Canadian Natural Resources (Canadian Listing)",
-    "numberOfShares": 800000.0,
-    "exerciseOptionPrice": 10.155925155925155,
-    "sharePrice": 44.421344421344415,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.443,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "CNQ-CA",
-    "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 800000.0,
     "exerciseOptionPrice": 13.9015939015939,
     "sharePrice": 44.421344421344415,
@@ -158,6 +136,28 @@
     "interactive": false
   },
   {
+    "exchange": "TORONTO",
+    "ticker": "CNQ-CA",
+    "companyName": "Canadian Natural Resources (Canadian Listing)",
+    "numberOfShares": 250000.0,
+    "exerciseOptionPrice": 27.314622314622312,
+    "sharePrice": 44.421344421344415,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.443,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "CNQ-CA",
+    "companyName": "Canadian Natural Resources (Canadian Listing)",
+    "numberOfShares": 800000.0,
+    "exerciseOptionPrice": 10.155925155925155,
+    "sharePrice": 44.421344421344415,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.443,
+    "interactive": false
+  },
+  {
     "exchange": "NYSE",
     "ticker": "CNQ-US",
     "companyName": "Canadian Natural Resources Ltd.",
@@ -201,17 +201,6 @@
     "exchange": "TORONTO",
     "ticker": "ESI-CA",
     "companyName": "Ensign Energy Services Inc.",
-    "numberOfShares": 125000.0,
-    "exerciseOptionPrice": 2.73042273042273,
-    "sharePrice": 2.9591129591129586,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.443,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "ESI-CA",
-    "companyName": "Ensign Energy Services Inc.",
     "numberOfShares": 112000.0,
     "exerciseOptionPrice": 0.37422037422037424,
     "sharePrice": 2.9591129591129586,
@@ -246,6 +235,17 @@
     "ticker": "ESI-CA",
     "companyName": "Ensign Energy Services Inc.",
     "numberOfShares": 43060656.0,
+    "sharePrice": 2.9591129591129586,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.443,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "ESI-CA",
+    "companyName": "Ensign Energy Services Inc.",
+    "numberOfShares": 125000.0,
+    "exerciseOptionPrice": 2.73042273042273,
     "sharePrice": 2.9591129591129586,
     "currencyCode": "CAD",
     "exchangeRate": 1.443,
