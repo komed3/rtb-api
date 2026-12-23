@@ -4,7 +4,7 @@
     "ticker": "CLS-US",
     "companyName": "Celestica, Inc.",
     "numberOfShares": 121000.0,
-    "sharePrice": 243.8,
+    "sharePrice": 243.38,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -14,30 +14,9 @@
     "ticker": "IDG-CA",
     "companyName": "Indigo Books and Music, Inc.",
     "numberOfShares": 16200000.0,
-    "sharePrice": 1.7255717255717256,
+    "sharePrice": 1.7303683113273107,
     "currencyCode": "CAD",
-    "exchangeRate": 1.443,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "ONEX-CA",
-    "companyName": "Onex Corp. (Canada)",
-    "numberOfShares": 230000.0,
-    "exerciseOptionPrice": 50.048510048510046,
-    "sharePrice": 79.92376992376992,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.443,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "ONEX-CA",
-    "companyName": "Onex Corp. (Canada)",
-    "numberOfShares": 8800000.0,
-    "sharePrice": 79.92376992376992,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.443,
+    "exchangeRate": 1.439,
     "interactive": false
   },
   {
@@ -45,10 +24,10 @@
     "ticker": "ONEX-CA",
     "companyName": "Onex Corp. (Canada)",
     "numberOfShares": 0.0,
-    "exerciseOptionPrice": 39.812889812889814,
-    "sharePrice": 79.92376992376992,
+    "exerciseOptionPrice": 39.92355802640723,
+    "sharePrice": 80.76441973592772,
     "currencyCode": "CAD",
-    "exchangeRate": 1.443,
+    "exchangeRate": 1.439,
     "interactive": false
   },
   {
@@ -56,10 +35,31 @@
     "ticker": "ONEX-CA",
     "companyName": "Onex Corp. (Canada)",
     "numberOfShares": 327000.0,
-    "exerciseOptionPrice": 56.89535689535689,
-    "sharePrice": 79.92376992376992,
+    "exerciseOptionPrice": 57.053509381514935,
+    "sharePrice": 80.76441973592772,
     "currencyCode": "CAD",
-    "exchangeRate": 1.443,
+    "exchangeRate": 1.439,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "ONEX-CA",
+    "companyName": "Onex Corp. (Canada)",
+    "numberOfShares": 230000.0,
+    "exerciseOptionPrice": 50.18763029881862,
+    "sharePrice": 80.76441973592772,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.439,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "ONEX-CA",
+    "companyName": "Onex Corp. (Canada)",
+    "numberOfShares": 8800000.0,
+    "sharePrice": 80.76441973592772,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.439,
     "interactive": false
   }
 ]

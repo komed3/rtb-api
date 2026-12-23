@@ -4,7 +4,7 @@
     "ticker": "ABBV-US",
     "companyName": "AbbVie Inc.",
     "numberOfShares": 100.0,
-    "sharePrice": 285.17,
+    "sharePrice": 287.33,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -14,9 +14,9 @@
     "ticker": "9926-HK",
     "companyName": "Akeso Inc",
     "numberOfShares": 2890000.0,
-    "sharePrice": 10.86984272875817,
+    "sharePrice": 10.746302965290017,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8336,
+    "exchangeRate": 7.8306,
     "interactive": false
   },
   {
@@ -24,7 +24,7 @@
     "ticker": "GOOGL-US",
     "companyName": "Alphabet",
     "numberOfShares": 5000.0,
-    "sharePrice": 282.49,
+    "sharePrice": 290.16,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -34,7 +34,7 @@
     "ticker": "BSX-US",
     "companyName": "Boston Scientific",
     "numberOfShares": 100.0,
-    "sharePrice": 45.01,
+    "sharePrice": 45.54,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -44,7 +44,7 @@
     "ticker": "EW-US",
     "companyName": "Edwards Lifesciences",
     "numberOfShares": 100.0,
-    "sharePrice": 105.9,
+    "sharePrice": 105.85,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -54,7 +54,7 @@
     "ticker": "LLY-US",
     "companyName": "Eli Lilly & Co.",
     "numberOfShares": 200.0,
-    "sharePrice": 1315.0,
+    "sharePrice": 1314.47,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -64,7 +64,7 @@
     "ticker": "GOOG-US",
     "companyName": "Google Inc. (Cl C)",
     "numberOfShares": 120600.0,
-    "sharePrice": 278.61,
+    "sharePrice": 285.87,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -74,7 +74,7 @@
     "ticker": "INTC-US",
     "companyName": "Intel Corp.",
     "numberOfShares": 900.0,
-    "sharePrice": 58.8,
+    "sharePrice": 59.2,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -84,7 +84,7 @@
     "ticker": "ISRG-US",
     "companyName": "Intuitive Surgical",
     "numberOfShares": 10400.0,
-    "sharePrice": 417.49,
+    "sharePrice": 429.9,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -94,7 +94,7 @@
     "ticker": "JNJ-US",
     "companyName": "Johnson & Johnson",
     "numberOfShares": 1000.0,
-    "sharePrice": 254.11,
+    "sharePrice": 254.43,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -104,7 +104,7 @@
     "ticker": "JPM-US",
     "companyName": "JPMorgan Chase & Co.",
     "numberOfShares": 100.0,
-    "sharePrice": 304.23,
+    "sharePrice": 305.93,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -114,7 +114,7 @@
     "ticker": "MREO-US",
     "companyName": "Mereo Biopharma",
     "numberOfShares": 842400.0,
-    "sharePrice": 0.261,
+    "sharePrice": 0.272,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -124,7 +124,7 @@
     "ticker": "MSFT-US",
     "companyName": "Microsoft",
     "numberOfShares": 200.0,
-    "sharePrice": 452.15,
+    "sharePrice": 458.76,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -134,7 +134,7 @@
     "ticker": "NVDA-US",
     "companyName": "Nvidia",
     "numberOfShares": 230.0,
-    "sharePrice": 141.22,
+    "sharePrice": 141.44,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -144,7 +144,7 @@
     "ticker": "PLTR-US",
     "companyName": "Palantir",
     "numberOfShares": 100.0,
-    "sharePrice": 204.26,
+    "sharePrice": 207.04,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -154,7 +154,7 @@
     "ticker": "PTGX-US",
     "companyName": "Protagonist Therapeutics",
     "numberOfShares": 100.0,
-    "sharePrice": 147.62,
+    "sharePrice": 147.39,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -164,7 +164,7 @@
     "ticker": "PLSE-US",
     "companyName": "Pulse BioSciences",
     "numberOfShares": 49450000.0,
-    "sharePrice": 48.37,
+    "sharePrice": 49.36,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -175,29 +175,7 @@
     "companyName": "Pulse BioSciences",
     "numberOfShares": 33000.0,
     "exerciseOptionPrice": 26.89,
-    "sharePrice": 48.37,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "SMMT-US",
-    "companyName": "Summit Therapeutics",
-    "numberOfShares": 10700.0,
-    "exerciseOptionPrice": 18.25,
-    "sharePrice": 23.44,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "SMMT-US",
-    "companyName": "Summit Therapeutics",
-    "numberOfShares": 6000.0,
-    "exerciseOptionPrice": 17.32,
-    "sharePrice": 23.44,
+    "sharePrice": 49.36,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -207,7 +185,7 @@
     "ticker": "SMMT-US",
     "companyName": "Summit Therapeutics",
     "numberOfShares": 573883000.0,
-    "sharePrice": 23.44,
+    "sharePrice": 22.51,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -218,7 +196,29 @@
     "companyName": "Summit Therapeutics",
     "numberOfShares": 4795000.0,
     "exerciseOptionPrice": 1.68,
-    "sharePrice": 23.44,
+    "sharePrice": 22.51,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "SMMT-US",
+    "companyName": "Summit Therapeutics",
+    "numberOfShares": 10700.0,
+    "exerciseOptionPrice": 18.25,
+    "sharePrice": 22.51,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "SMMT-US",
+    "companyName": "Summit Therapeutics",
+    "numberOfShares": 6000.0,
+    "exerciseOptionPrice": 17.32,
+    "sharePrice": 22.51,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -228,7 +228,7 @@
     "ticker": "XE-US",
     "companyName": "X-Energy",
     "numberOfShares": 924500.0,
-    "sharePrice": 9.51,
+    "sharePrice": 10.39,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false

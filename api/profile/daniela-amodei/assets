@@ -3,19 +3,9 @@
     "exchange": "NASDAQ",
     "ticker": "ANT-US",
     "companyName": "Anthropic",
-    "numberOfShares": 234941162.0,
-    "sharePrice": 155.07,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "ANT-US",
-    "companyName": "Anthropic",
     "numberOfShares": 992500.0,
     "exerciseOptionPrice": 2.38,
-    "sharePrice": 155.07,
+    "sharePrice": 148.5,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -26,7 +16,17 @@
     "companyName": "Anthropic",
     "numberOfShares": 1323450.0,
     "exerciseOptionPrice": 17.66,
-    "sharePrice": 155.07,
+    "sharePrice": 148.5,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
+    "exchange": "NASDAQ",
+    "ticker": "ANT-US",
+    "companyName": "Anthropic",
+    "numberOfShares": 234941162.0,
+    "sharePrice": 148.5,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
