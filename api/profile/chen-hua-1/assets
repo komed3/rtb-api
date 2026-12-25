@@ -4,9 +4,9 @@
     "ticker": "2369-HK",
     "companyName": "Coolpad Group",
     "numberOfShares": 3131360000.0,
-    "sharePrice": 0.01850953560213434,
+    "sharePrice": 0.0185041028062429,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8338,
+    "exchangeRate": 7.8361,
     "interactive": false
   },
   {
@@ -14,9 +14,9 @@
     "ticker": "1396-HK",
     "companyName": "Guangdong - Hong Kong Greater Bay Area Holdings",
     "numberOfShares": 2555175.0,
-    "sharePrice": 1.1788659399014525,
+    "sharePrice": 1.180434144536185,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8338,
+    "exchangeRate": 7.8361,
     "interactive": false
   },
   {
@@ -24,9 +24,9 @@
     "ticker": "1468-HK",
     "companyName": "Kingkey Financial International",
     "numberOfShares": 400000.0,
-    "sharePrice": 0.02106257499553218,
+    "sharePrice": 0.0210563928484833,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8338,
+    "exchangeRate": 7.8361,
     "interactive": false
   },
   {
@@ -34,9 +34,9 @@
     "ticker": "550-HK",
     "companyName": "Kingkey Intelligence Culture",
     "numberOfShares": 123038000.0,
-    "sharePrice": 0.04914600832290842,
+    "sharePrice": 0.04275085820752671,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8338,
+    "exchangeRate": 7.8361,
     "interactive": false
   },
   {
@@ -44,9 +44,9 @@
     "ticker": "1357-HK",
     "companyName": "Meitu, Inc",
     "numberOfShares": 0.0,
-    "sharePrice": 0.45252623247976714,
+    "sharePrice": 0.45813606258215184,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8338,
+    "exchangeRate": 7.8361,
     "interactive": false
   },
   {
@@ -54,9 +54,9 @@
     "ticker": "1337-HK",
     "companyName": "Razer Inc",
     "numberOfShares": 0.0,
-    "sharePrice": 0.3574255150756976,
+    "sharePrice": 0.357320605913656,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8338,
+    "exchangeRate": 7.8361,
     "interactive": false
   },
   {
@@ -64,9 +64,9 @@
     "ticker": "000048-CN",
     "companyName": "Shenzhen Kondarl Group",
     "numberOfShares": 0.0,
-    "sharePrice": 1.5042189689615075,
+    "sharePrice": 1.4629999701732932,
     "currencyCode": "CNY",
-    "exchangeRate": 6.7078,
+    "exchangeRate": 6.7054,
     "interactive": false
   },
   {
@@ -74,19 +74,9 @@
     "ticker": "000048-CN",
     "companyName": "Shenzhen Kondarl Group",
     "numberOfShares": 161000000.0,
-    "sharePrice": 1.5042189689615075,
+    "sharePrice": 1.4629999701732932,
     "currencyCode": "CNY",
-    "exchangeRate": 6.7078,
-    "interactive": false
-  },
-  {
-    "exchange": "SHENZHEN",
-    "ticker": "000608-CN",
-    "companyName": "Yang Guang",
-    "numberOfShares": 0.0,
-    "sharePrice": 0.6678791854259222,
-    "currencyCode": "CNY",
-    "exchangeRate": 6.7078,
+    "exchangeRate": 6.7054,
     "interactive": false
   },
   {
@@ -94,9 +84,19 @@
     "ticker": "000608-CN",
     "companyName": "Yang Guang",
     "numberOfShares": 116000000.0,
-    "sharePrice": 0.6678791854259222,
+    "sharePrice": 0.6442568675992484,
     "currencyCode": "CNY",
-    "exchangeRate": 6.7078,
+    "exchangeRate": 6.7054,
+    "interactive": false
+  },
+  {
+    "exchange": "SHENZHEN",
+    "ticker": "000608-CN",
+    "companyName": "Yang Guang",
+    "numberOfShares": 0.0,
+    "sharePrice": 0.6442568675992484,
+    "currencyCode": "CNY",
+    "exchangeRate": 6.7054,
     "interactive": false
   }
 ]
