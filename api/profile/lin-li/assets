@@ -4,9 +4,9 @@
     "ticker": "000039-CN",
     "companyName": "China International Marine Containers",
     "numberOfShares": 177710000.0,
-    "sharePrice": 1.5987114862648015,
+    "sharePrice": 1.5760877699779976,
     "currencyCode": "CNY",
-    "exchangeRate": 6.7054,
+    "exchangeRate": 6.6811,
     "interactive": false
   },
   {
@@ -14,9 +14,9 @@
     "ticker": "600016-CN",
     "companyName": "China Minsheng Banking",
     "numberOfShares": 1760500000.0,
-    "sharePrice": 0.5204760342410595,
+    "sharePrice": 0.5253625899926658,
     "currencyCode": "CNY",
-    "exchangeRate": 6.7054,
+    "exchangeRate": 6.6811,
     "interactive": false
   },
   {
@@ -24,19 +24,9 @@
     "ticker": "1988-HK",
     "companyName": "China Minsheng Banking (HK-listed)",
     "numberOfShares": 199300000.0,
-    "sharePrice": 0.39815724658950247,
+    "sharePrice": 0.40122472411813487,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8361,
-    "interactive": false
-  },
-  {
-    "exchange": "SHENZHEN",
-    "ticker": "002945-CN",
-    "companyName": "ChinaLin Securities",
-    "numberOfShares": 1401810000.0,
-    "sharePrice": 2.1117308437975364,
-    "currencyCode": "CNY",
-    "exchangeRate": 6.7054,
+    "exchangeRate": 7.8385,
     "interactive": false
   },
   {
@@ -44,9 +34,19 @@
     "ticker": "002945-CN",
     "companyName": "ChinaLin Securities",
     "numberOfShares": 0.0,
-    "sharePrice": 2.1117308437975364,
+    "sharePrice": 2.122404993189744,
     "currencyCode": "CNY",
-    "exchangeRate": 6.7054,
+    "exchangeRate": 6.6811,
+    "interactive": false
+  },
+  {
+    "exchange": "SHENZHEN",
+    "ticker": "002945-CN",
+    "companyName": "ChinaLin Securities",
+    "numberOfShares": 1401810000.0,
+    "sharePrice": 2.122404993189744,
+    "currencyCode": "CNY",
+    "exchangeRate": 6.6811,
     "interactive": false
   }
 ]

@@ -14,9 +14,9 @@
     "ticker": "ARX-CA",
     "companyName": "Arc Resources Ltd.",
     "numberOfShares": 1502000.0,
-    "sharePrice": 23.55515420950264,
+    "sharePrice": 23.63725080161717,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -24,9 +24,9 @@
     "ticker": "AZN-GB",
     "companyName": "AstraZeneca",
     "numberOfShares": 9825.0,
-    "sharePrice": 176.51254617246212,
+    "sharePrice": 178.04503582395088,
     "currencyCode": "GBP",
-    "exchangeRate": 0.7851,
+    "exchangeRate": 0.7816,
     "interactive": false
   },
   {
@@ -34,9 +34,9 @@
     "ticker": "BTE-CA",
     "companyName": "Baytex Energy Corp.",
     "numberOfShares": 13000000.0,
-    "sharePrice": 3.855237565990553,
+    "sharePrice": 3.9174682838421857,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -44,9 +44,9 @@
     "ticker": "BATS-GB",
     "companyName": "British Amer Tobacco",
     "numberOfShares": 7500.0,
-    "sharePrice": 58.14545917717488,
+    "sharePrice": 57.83009211873082,
     "currencyCode": "GBP",
-    "exchangeRate": 0.7851,
+    "exchangeRate": 0.7816,
     "interactive": false
   },
   {
@@ -54,9 +54,9 @@
     "ticker": "BT.A-GB",
     "companyName": "BT Group",
     "numberOfShares": 482500.0,
-    "sharePrice": 2.8620557890714555,
+    "sharePrice": 2.8492835209826,
     "currencyCode": "GBP",
-    "exchangeRate": 0.7851,
+    "exchangeRate": 0.7816,
     "interactive": false
   },
   {
@@ -64,9 +64,20 @@
     "ticker": "CFW-CA",
     "companyName": "Calfrac Well Services",
     "numberOfShares": 117606.0,
-    "sharePrice": 4.049736037788275,
+    "sharePrice": 4.049909382406245,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "CNQ-CA",
+    "companyName": "Canadian Natural Resources (Canadian Listing)",
+    "numberOfShares": 450000.0,
+    "exerciseOptionPrice": 12.292625121985223,
+    "sharePrice": 46.02676704307821,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -74,10 +85,10 @@
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 200000.0,
-    "exerciseOptionPrice": 27.705612670186163,
-    "sharePrice": 45.65851625451515,
+    "exerciseOptionPrice": 27.8021748222501,
+    "sharePrice": 46.02676704307821,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -85,10 +96,10 @@
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 450000.0,
-    "exerciseOptionPrice": 12.882050569602669,
-    "sharePrice": 45.65851625451515,
+    "exerciseOptionPrice": 12.92694827826572,
+    "sharePrice": 46.02676704307821,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -96,10 +107,10 @@
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 450000.0,
-    "exerciseOptionPrice": 13.444706863017505,
-    "sharePrice": 45.65851625451515,
+    "exerciseOptionPrice": 13.49156559319671,
+    "sharePrice": 46.02676704307821,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -107,10 +118,10 @@
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 250000.0,
-    "exerciseOptionPrice": 27.379133092525702,
-    "sharePrice": 45.65851625451515,
+    "exerciseOptionPrice": 27.47455736790743,
+    "sharePrice": 46.02676704307821,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -118,10 +129,10 @@
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 800000.0,
-    "exerciseOptionPrice": 10.179911086412892,
-    "sharePrice": 45.65851625451515,
+    "exerciseOptionPrice": 10.21539104976997,
+    "sharePrice": 46.02676704307821,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -129,10 +140,10 @@
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 800000.0,
-    "exerciseOptionPrice": 13.934426229508196,
-    "sharePrice": 45.65851625451515,
+    "exerciseOptionPrice": 13.982991774710719,
+    "sharePrice": 46.02676704307821,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -140,21 +151,10 @@
     "ticker": "CNQ-CA",
     "companyName": "Canadian Natural Resources (Canadian Listing)",
     "numberOfShares": 250000.0,
-    "exerciseOptionPrice": 22.280494581828286,
-    "sharePrice": 45.65851625451515,
+    "exerciseOptionPrice": 22.358148612853757,
+    "sharePrice": 46.02676704307821,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "CNQ-CA",
-    "companyName": "Canadian Natural Resources (Canadian Listing)",
-    "numberOfShares": 450000.0,
-    "exerciseOptionPrice": 12.249930536260074,
-    "sharePrice": 45.65851625451515,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -162,7 +162,7 @@
     "ticker": "CNQ-US",
     "companyName": "Canadian Natural Resources Ltd.",
     "numberOfShares": 44521264.0,
-    "sharePrice": 45.82,
+    "sharePrice": 46.1,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -172,9 +172,9 @@
     "ticker": "CJ-CA",
     "companyName": "Cardinal Energy",
     "numberOfShares": 25534000.0,
-    "sharePrice": 7.724367879966657,
+    "sharePrice": 7.772201310469817,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -182,9 +182,9 @@
     "ticker": "DGE-GB",
     "companyName": "Diageo",
     "numberOfShares": 16049.999999999998,
-    "sharePrice": 24.385428607820657,
+    "sharePrice": 24.54580348004094,
     "currencyCode": "GBP",
-    "exchangeRate": 0.7851,
+    "exchangeRate": 0.7816,
     "interactive": false
   },
   {
@@ -192,41 +192,9 @@
     "ticker": "ERF-CA",
     "companyName": "Enerplus Corp.",
     "numberOfShares": 1033326.0,
-    "sharePrice": 18.602389552653516,
+    "sharePrice": 18.667224313397462,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "ESI-CA",
-    "companyName": "Ensign Energy Services Inc.",
-    "numberOfShares": 43060656.0,
-    "sharePrice": 2.9730480689080303,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "ESI-CA",
-    "companyName": "Ensign Energy Services Inc.",
-    "numberOfShares": 125000.0,
-    "exerciseOptionPrice": 2.7368713531536537,
-    "sharePrice": 2.9730480689080303,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
-    "interactive": false
-  },
-  {
-    "exchange": "TORONTO",
-    "ticker": "ESI-CA",
-    "companyName": "Ensign Energy Services Inc.",
-    "numberOfShares": 112000.0,
-    "exerciseOptionPrice": 0.37510419560989167,
-    "sharePrice": 2.9730480689080303,
-    "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -234,10 +202,10 @@
     "ticker": "ESI-CA",
     "companyName": "Ensign Energy Services Inc.",
     "numberOfShares": 0.0,
-    "exerciseOptionPrice": 3.952486801889414,
-    "sharePrice": 2.9730480689080303,
+    "exerciseOptionPrice": 3.9662623727868396,
+    "sharePrice": 2.9694688414889163,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -245,10 +213,42 @@
     "ticker": "ESI-CA",
     "companyName": "Ensign Energy Services Inc.",
     "numberOfShares": 150000.0,
-    "exerciseOptionPrice": 1.0836343428730204,
-    "sharePrice": 2.9730480689080303,
+    "exerciseOptionPrice": 1.0874111250522793,
+    "sharePrice": 2.9694688414889163,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "ESI-CA",
+    "companyName": "Ensign Energy Services Inc.",
+    "numberOfShares": 43060656.0,
+    "sharePrice": 2.9694688414889163,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.4346,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "ESI-CA",
+    "companyName": "Ensign Energy Services Inc.",
+    "numberOfShares": 125000.0,
+    "exerciseOptionPrice": 2.7464101491705004,
+    "sharePrice": 2.9694688414889163,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.4346,
+    "interactive": false
+  },
+  {
+    "exchange": "TORONTO",
+    "ticker": "ESI-CA",
+    "companyName": "Ensign Energy Services Inc.",
+    "numberOfShares": 112000.0,
+    "exerciseOptionPrice": 0.37641154328732745,
+    "sharePrice": 2.9694688414889163,
+    "currencyCode": "CAD",
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -256,9 +256,9 @@
     "ticker": "FORZ-CA",
     "companyName": "Forza Petroleum Limited",
     "numberOfShares": 9935700.0,
-    "sharePrice": 0.10419560989163656,
+    "sharePrice": 0.10455876202425762,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -266,9 +266,9 @@
     "ticker": "FRU-CA",
     "companyName": "Freehold Royalties",
     "numberOfShares": 550000.0,
-    "sharePrice": 11.787996665740483,
+    "sharePrice": 11.870904781820716,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -276,9 +276,9 @@
     "ticker": "III-CA",
     "companyName": "Imperial Metals Corp.",
     "numberOfShares": 69375775.0,
-    "sharePrice": 2.889691580994721,
+    "sharePrice": 2.9276453366792135,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -286,9 +286,9 @@
     "ticker": "IPO-CA",
     "companyName": "InPlay Oil",
     "numberOfShares": 1535.0,
-    "sharePrice": 11.822728535704362,
+    "sharePrice": 11.94061062317022,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -296,9 +296,9 @@
     "ticker": "MAL-CA",
     "companyName": "Magellan Aerospace Corp.",
     "numberOfShares": 43056979.0,
-    "sharePrice": 27.653514865240346,
+    "sharePrice": 27.303778056601143,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -306,9 +306,9 @@
     "ticker": "PXT-CA",
     "companyName": "Parex Resources",
     "numberOfShares": 265000.0,
-    "sharePrice": 13.851069741594888,
+    "sharePrice": 13.927227101631116,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -316,9 +316,9 @@
     "ticker": "PD-CA",
     "companyName": "Precision Drilling",
     "numberOfShares": 639610.0,
-    "sharePrice": 95.38066129480411,
+    "sharePrice": 96.39620800223058,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -326,9 +326,9 @@
     "ticker": "RCG-CA",
     "companyName": "RF Capital Group",
     "numberOfShares": 406307.0,
-    "sharePrice": 13.885801611558765,
+    "sharePrice": 13.934197685766065,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -336,9 +336,9 @@
     "ticker": "RCI.A-CA",
     "companyName": "Rogers Communications Inc. (Cl A)",
     "numberOfShares": 468123.0,
-    "sharePrice": 38.29535982217283,
+    "sharePrice": 38.72159486965007,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -346,9 +346,9 @@
     "ticker": "SU-CA",
     "companyName": "Suncor Energy",
     "numberOfShares": 1000000.0,
-    "sharePrice": 67.40761322589609,
+    "sharePrice": 67.75407779171894,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -356,9 +356,9 @@
     "ticker": "SPB-CA",
     "companyName": "Superior Plus Corp",
     "numberOfShares": 485300.0,
-    "sharePrice": 3.5565434843011947,
+    "sharePrice": 3.575909661229611,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -366,9 +366,9 @@
     "ticker": "T-CA",
     "companyName": "Telus",
     "numberOfShares": 2100000.0,
-    "sharePrice": 9.95415393164768,
+    "sharePrice": 10.065523490868534,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -376,9 +376,9 @@
     "ticker": "TPZ-CA",
     "companyName": "Topaz Energy Corp",
     "numberOfShares": 1201800.0,
-    "sharePrice": 19.72770213948319,
+    "sharePrice": 19.894047121148752,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -386,9 +386,9 @@
     "ticker": "TOU-CA",
     "companyName": "Tourmaline Oil Corp.",
     "numberOfShares": 1148000.0,
-    "sharePrice": 43.56071130869686,
+    "sharePrice": 43.71950369440959,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -396,9 +396,9 @@
     "ticker": "TA-CA",
     "companyName": "TransAlta",
     "numberOfShares": 1817075.0,
-    "sharePrice": 15.539038621839401,
+    "sharePrice": 15.600167294019236,
     "currencyCode": "CAD",
-    "exchangeRate": 1.4396,
+    "exchangeRate": 1.4346,
     "interactive": false
   },
   {
@@ -406,7 +406,7 @@
     "ticker": "VOD-US",
     "companyName": "Vodafone-USD",
     "numberOfShares": 596000.0,
-    "sharePrice": 16.19,
+    "sharePrice": 16.35,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false

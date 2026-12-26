@@ -4,9 +4,9 @@
     "ticker": "2373-HK",
     "companyName": "Beauty Farm Medical and Health Industry",
     "numberOfShares": 4000000.0,
-    "sharePrice": 2.4769974859943082,
+    "sharePrice": 2.4762390763538944,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8361,
+    "exchangeRate": 7.8385,
     "interactive": false
   },
   {
@@ -14,19 +14,9 @@
     "ticker": "2367-HK",
     "companyName": "Giant Biogene Holding",
     "numberOfShares": 585330000.0,
-    "sharePrice": 2.334069243628846,
+    "sharePrice": 2.338457613063724,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8361,
-    "interactive": false
-  },
-  {
-    "exchange": "SHENZHEN",
-    "ticker": "300775-CN",
-    "companyName": "Xian Triangle Defense",
-    "numberOfShares": 0.0,
-    "sharePrice": 2.3891192173472127,
-    "currencyCode": "CNY",
-    "exchangeRate": 6.7054,
+    "exchangeRate": 7.8385,
     "interactive": false
   },
   {
@@ -34,9 +24,19 @@
     "ticker": "300775-CN",
     "companyName": "Xian Triangle Defense",
     "numberOfShares": 21220000.0,
-    "sharePrice": 2.3891192173472127,
+    "sharePrice": 2.3514091990839834,
     "currencyCode": "CNY",
-    "exchangeRate": 6.7054,
+    "exchangeRate": 6.6811,
+    "interactive": false
+  },
+  {
+    "exchange": "SHENZHEN",
+    "ticker": "300775-CN",
+    "companyName": "Xian Triangle Defense",
+    "numberOfShares": 0.0,
+    "sharePrice": 2.3514091990839834,
+    "currencyCode": "CNY",
+    "exchangeRate": 6.6811,
     "interactive": false
   }
 ]
