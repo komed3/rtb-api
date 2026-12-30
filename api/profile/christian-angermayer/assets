@@ -4,19 +4,9 @@
     "ticker": "Z29-DE",
     "companyName": "029 Group",
     "numberOfShares": 1800000.0,
-    "sharePrice": 42.81280102750723,
+    "sharePrice": 42.70310665100886,
     "currencyCode": "EUR",
-    "exchangeRate": 0.9343,
-    "interactive": false
-  },
-  {
-    "exchange": "NASDAQ",
-    "ticker": "ATAI-US",
-    "companyName": "ATAI Life Sciences",
-    "numberOfShares": 33127707.0,
-    "sharePrice": 7.35,
-    "currencyCode": "USD",
-    "exchangeRate": 1.0,
+    "exchangeRate": 0.9367,
     "interactive": false
   },
   {
@@ -31,13 +21,23 @@
     "interactive": false
   },
   {
+    "exchange": "NASDAQ",
+    "ticker": "ATAI-US",
+    "companyName": "ATAI Life Sciences",
+    "numberOfShares": 33127707.0,
+    "sharePrice": 7.35,
+    "currencyCode": "USD",
+    "exchangeRate": 1.0,
+    "interactive": false
+  },
+  {
     "exchange": "XETRA",
     "ticker": "SRAG-DE",
     "companyName": "Cryptology Asset Group PLC",
     "numberOfShares": 70960825.0,
-    "sharePrice": 2.1727496521459915,
+    "sharePrice": 2.1671826625386994,
     "currencyCode": "EUR",
-    "exchangeRate": 0.9343,
+    "exchangeRate": 0.9367,
     "interactive": false
   },
   {
@@ -46,7 +46,7 @@
     "companyName": "Neuphoria Therapeutics",
     "numberOfShares": 65477.99999999999,
     "exerciseOptionPrice": 37.95180722891566,
-    "sharePrice": 2.86,
+    "sharePrice": 2.89,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false
@@ -56,9 +56,9 @@
     "ticker": "NB2-DE",
     "companyName": "Northern Data AG",
     "numberOfShares": 2349271.0,
-    "sharePrice": 8.032751792786042,
+    "sharePrice": 7.92676417209352,
     "currencyCode": "EUR",
-    "exchangeRate": 0.9343,
+    "exchangeRate": 0.9367,
     "interactive": false
   },
   {
@@ -74,9 +74,9 @@
     "ticker": "IPOK-DE",
     "companyName": "SQD Strategies AG",
     "numberOfShares": 194440.0,
-    "sharePrice": 100.07492240179813,
+    "sharePrice": 94.48062346535711,
     "currencyCode": "EUR",
-    "exchangeRate": 0.9343,
+    "exchangeRate": 0.9367,
     "interactive": false
   },
   {
@@ -84,7 +84,7 @@
     "ticker": "CUPR-US",
     "companyName": "Super Copper",
     "numberOfShares": 500000.0,
-    "sharePrice": 1.64,
+    "sharePrice": 1.68,
     "currencyCode": "USD",
     "exchangeRate": 1.0,
     "interactive": false

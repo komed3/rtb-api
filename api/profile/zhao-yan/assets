@@ -4,9 +4,9 @@
     "ticker": "2009-HK",
     "companyName": "BBMG",
     "numberOfShares": 0.0,
-    "sharePrice": 0.06889073164508516,
+    "sharePrice": 0.06697795468462951,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8385,
+    "exchangeRate": 7.8384,
     "interactive": false
   },
   {
@@ -14,19 +14,9 @@
     "ticker": "688363-CN",
     "companyName": "Bloomage Biotechnology Corp",
     "numberOfShares": 283615000.0,
-    "sharePrice": 4.662405891245453,
+    "sharePrice": 4.6392986445647955,
     "currencyCode": "CNY",
-    "exchangeRate": 6.6811,
-    "interactive": false
-  },
-  {
-    "exchange": "SHENZHEN",
-    "ticker": "002797-CN",
-    "companyName": "First Capital Securities",
-    "numberOfShares": 187567000.0,
-    "sharePrice": 0.7887922647468231,
-    "currencyCode": "CNY",
-    "exchangeRate": 6.6811,
+    "exchangeRate": 6.6842,
     "interactive": false
   },
   {
@@ -34,9 +24,19 @@
     "ticker": "002797-CN",
     "companyName": "First Capital Securities",
     "numberOfShares": 0.0,
-    "sharePrice": 0.7887922647468231,
+    "sharePrice": 0.7884264384668322,
     "currencyCode": "CNY",
-    "exchangeRate": 6.6811,
+    "exchangeRate": 6.6842,
+    "interactive": false
+  },
+  {
+    "exchange": "SHENZHEN",
+    "ticker": "002797-CN",
+    "companyName": "First Capital Securities",
+    "numberOfShares": 187567000.0,
+    "sharePrice": 0.7884264384668322,
+    "currencyCode": "CNY",
+    "exchangeRate": 6.6842,
     "interactive": false
   }
 ]
