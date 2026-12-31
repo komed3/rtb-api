@@ -4,19 +4,9 @@
     "ticker": "3800-HK",
     "companyName": "GCL Poly Energy Holdings",
     "numberOfShares": 6405000000.0,
-    "sharePrice": 0.05103082261686059,
+    "sharePrice": 0.04848670443525749,
     "currencyCode": "HKD",
-    "exchangeRate": 7.8384,
-    "interactive": false
-  },
-  {
-    "exchange": "SHENZHEN",
-    "ticker": "002506-CN",
-    "companyName": "GCL System Integration Technology",
-    "numberOfShares": -681500000.0,
-    "sharePrice": 0.20496095269441372,
-    "currencyCode": "CNY",
-    "exchangeRate": 6.6842,
+    "exchangeRate": 7.8372,
     "interactive": false
   },
   {
@@ -24,9 +14,19 @@
     "ticker": "002506-CN",
     "companyName": "GCL System Integration Technology",
     "numberOfShares": 1415000000.0,
-    "sharePrice": 0.20496095269441372,
+    "sharePrice": 0.1993345523215731,
     "currencyCode": "CNY",
-    "exchangeRate": 6.6842,
+    "exchangeRate": 6.6722,
+    "interactive": false
+  },
+  {
+    "exchange": "SHENZHEN",
+    "ticker": "002506-CN",
+    "companyName": "GCL System Integration Technology",
+    "numberOfShares": -681500000.0,
+    "sharePrice": 0.1993345523215731,
+    "currencyCode": "CNY",
+    "exchangeRate": 6.6722,
     "interactive": false
   }
 ]
